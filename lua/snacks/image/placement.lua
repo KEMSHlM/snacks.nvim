@@ -538,6 +538,10 @@ function M:update()
     self:hide()
     return
   end
+  if self.hidden then
+    self:show()
+    return
+  end
   self.img:place(self)
 
   self:debug("update")
